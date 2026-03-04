@@ -2,11 +2,10 @@
 import { defineConfig } from "vite"
 import { playwright } from "@vitest/browser-playwright"
 import solidPlugin from "vite-plugin-solid"
-import devtools from "solid-devtools/vite"
 import deno from "@deno/vite-plugin"
 
 export default defineConfig({
-  plugins: [deno(), devtools(), solidPlugin()],
+  plugins: [deno(), solidPlugin()],
   server: {
     port: 3000,
   },
@@ -24,6 +23,6 @@ export default defineConfig({
         { browser: "chromium" },
       ],
     },
-    environment: "node"
+    environment: "node",
   },
 })
